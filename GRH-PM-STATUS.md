@@ -209,3 +209,6 @@ brief's limit of about four PRs in review.
 - #47167: merged main into `grh/free-integers` (import conflict only), pushed 5e8d559b. Upstream CI is the final check.
 - §2.1(e): no maintainer help assumed. Once #47169 merges, update `grh/character-cancellation` to current main and open a fresh PR (one `gh api` command for Barinder).
 - No subagents running. PM activity paused to save usage; resume on request.
+- #47169: main landed duplicates (#46831). Reworked to add only the four new declarations to main's file (6bd18359). Needs round3.sh (body update).
+- #47165: fixed the two remaining proof-quality findings (2f10b177).
+- Scope: finish in-flight PRs only; no new work.
