@@ -204,3 +204,8 @@ brief's limit of about four PRs in review.
 | 7 | §2.1(d): twist of a semisimple representation is semisimple (survey backup) | done, branch pushed (see PRs) |
 | 3 | §5.6(d): root quotients at a unitary matrix | done, branch pushed (see PRs) |
 | 4 | §9.1(b) core: orbit weights summing to `c` | done, branch pushed (see PRs) |
+
+## 2026-11-30 update
+- #47167: merged main into `grh/free-integers` (import conflict only), pushed 5e8d559b. Upstream CI is the final check.
+- §2.1(e): no maintainer help assumed. Once #47169 merges, update `grh/character-cancellation` to current main and open a fresh PR (one `gh api` command for Barinder).
+- No subagents running. PM activity paused to save usage; resume on request.
