@@ -8,11 +8,19 @@ Updated 2026-11-27 03:05 (UTC) by the PM cloud session. Brief: `GRH-PM-BRIEF.md`
   `BarinderBanwait/TauCeti-fork` with push access) took over. Barinder confirmed the whole plan
   in that session. It can push to the fork; upstream writes are refused (see below).
 
-## Blocked on Barinder
+## Blocked on Barinder (or a maintainer)
 
-- Nothing right now. `open-all.sh` was run 2026-11-27 morning: #46351 body updated, seven PRs
-  opened (#47165–#47171). Upstream writes from cloud sessions still return 403 (Zulip request
-  to Chris pending), so new thread replies and body edits will again be collected here.
+State on 2026-11-30:
+- #46351 merged (Bors).
+- #47170 (approximating monoids) is superseded by main's
+  `TauCeti/Topology/Algebra/ApproximatingMonoid.lean`; CI fails on duplicate declarations.
+  Should be closed; the session cannot (403).
+- #47171 and its replacement #48454 (§2.1(e)) were auto-closed as duplicates of #47169 (§2.1(d))
+  because both carry target id `2.1`. Needs the `keep` label from a maintainer (Barinder lacks
+  label permission). #48454 also has a merge conflict now.
+- #47165–#47169: review findings being fixed on the fork branches; replies and body updates
+  will be ready to post (session still gets 403 on upstream writes, even after the
+  tauceti-claims invite).
 
 ## Environment
 
