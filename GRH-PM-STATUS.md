@@ -10,17 +10,17 @@ Updated 2026-11-27 03:05 (UTC) by the PM cloud session. Brief: `GRH-PM-BRIEF.md`
 
 ## Blocked on Barinder (or a maintainer)
 
-State on 2026-11-30:
-- #46351 merged (Bors).
-- #47170 (approximating monoids) is superseded by main's
-  `TauCeti/Topology/Algebra/ApproximatingMonoid.lean`; CI fails on duplicate declarations.
-  Should be closed; the session cannot (403).
-- #47171 and its replacement #48454 (§2.1(e)) were auto-closed as duplicates of #47169 (§2.1(d))
-  because both carry target id `2.1`. Needs the `keep` label from a maintainer (Barinder lacks
-  label permission). #48454 also has a merge conflict now.
-- #47165–#47169: review findings being fixed on the fork branches; replies and body updates
-  will be ready to post (session still gets 403 on upstream writes, even after the
-  tauceti-claims invite).
+**Run `bash round2.sh`** from a checkout of this branch (with `gh` logged in as you; it uses
+`gh api` only). It updates the descriptions of #47165–#47169, posts the 28 review-thread
+replies for the fixes pushed on 2026-11-30, and closes #47170 (superseded by main).
+
+Still needing a maintainer: the `keep` label on #48454 (§2.1(e), auto-closed as a duplicate of
+#47169 because both carry target id `2.1`); and the Claude GitHub App's pull-request write
+permission on TauCetiProject (403 persists after the tauceti-claims invite).
+
+Pushed 2026-11-30: #47165 `3a04664f`, #47166 `f322a9a8`, #47167 `cf72ae3c`, #47168 `f660e10f`,
+#47169 `4a615f98`. Each built with all downstream importers; axioms standard; Mathlib `#lint`
+clean.
 
 ## Environment
 
