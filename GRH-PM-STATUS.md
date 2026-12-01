@@ -212,3 +212,8 @@ brief's limit of about four PRs in review.
 - #47169: main landed duplicates (#46831). Reworked to add only the four new declarations to main's file (6bd18359). Needs round3.sh (body update).
 - #47165: fixed the two remaining proof-quality findings (2f10b177).
 - Scope: finish in-flight PRs only; no new work.
+- 2026-12-01 round 4: CI green on all three; fixed the remaining review findings.
+  #47165 (8ae47eb0): degree bound generalised into FieldTheory/Minpoly/TorsionFree.lean; matrix-only lemmas removed.
+  #47167 (f57ef1a0): weight_comp_eq_apply_linearCombination restated as weight_comp; uses renamed.
+  #47169 (381943cf): Equiv.isSemisimpleRepresentation_iff moved to Subrepresentation/Semisimple.lean.
+  Needs round4.sh (three body updates).
