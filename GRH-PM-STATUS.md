@@ -217,3 +217,6 @@ brief's limit of about four PRs in review.
   #47167 (f57ef1a0): weight_comp_eq_apply_linearCombination restated as weight_comp; uses renamed.
   #47169 (381943cf): Equiv.isSemisimpleRepresentation_iff moved to Subrepresentation/Semisimple.lean.
   Needs round4.sh (three body updates).
+- 2026-12-01 15:30: #47169 MERGED (Bors). §2.1(e) dropped: main already has it (#46740, 2026-11-27,
+  TauCeti/RepresentationTheory/Semisimple/CharacterCancellation.lean). Branch grh/character-cancellation is obsolete.
+  Remaining: #47165, #47167 — waiting on round5.sh.
