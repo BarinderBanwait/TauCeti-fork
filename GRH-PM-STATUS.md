@@ -220,3 +220,5 @@ brief's limit of about four PRs in review.
 - 2026-12-01 15:30: #47169 MERGED (Bors). §2.1(e) dropped: main already has it (#46740, 2026-11-27,
   TauCeti/RepresentationTheory/Semisimple/CharacterCancellation.lean). Branch grh/character-cancellation is obsolete.
   Remaining: #47165, #47167 — waiting on round5.sh.
+- 2026-12-02: Barinder chose to wind down after #47165 and #47167. No new work.
+  Code findings: push to fork only. Script only if a PR is stuck on a description/reply.
