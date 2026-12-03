@@ -222,3 +222,4 @@ brief's limit of about four PRs in review.
   Remaining: #47165, #47167 — waiting on round5.sh.
 - 2026-12-02: Barinder chose to wind down after #47165 and #47167. No new work.
   Code findings: push to fork only. Script only if a PR is stuck on a description/reply.
+- 2026-12-03: #47165 MERGED. #47167 approved, in Bors staging. PM work wound down; no further check-ins.
